@@ -1,0 +1,10 @@
+# Cattura interna di Playwright MCP (snapshot, log, console)
+.playwright-mcp/
+
+# File temporanei / OS
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Eventuali dati intermedi
+_imgdata*.json
